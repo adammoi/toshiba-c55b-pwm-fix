@@ -1,0 +1,16 @@
+firmware/
+HANDOVER.md
+*.exe
+*.sys
+*.dll
+*.asm
+*.aml
+*.dsl
+*.log
+*.bak
+bcd_backup.*
+*.LOG1
+*.LOG2
+*.zip
+*.cer
+*.pfx
